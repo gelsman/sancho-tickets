@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SANCHO TICKETS — VJ en concert</title>
+<style>
+:root{--lime:#d8ff48;--ink:#111;--paper:#f4f2ed}*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+header{background:#101010;color:white;padding:20px 6%;display:flex;justify-content:space-between;align-items:center}
+.brand{font-weight:900;letter-spacing:2px}.brand span{color:var(--lime)}.tag{font-size:10px;letter-spacing:1px;border:1px solid #555;border-radius:30px;padding:8px 11px}
+.hero{background:radial-gradient(circle at 80% 20%,#554b20,#161616 55%);color:white;padding:65px 8% 55px;position:relative;overflow:hidden}
+.kicker{color:var(--lime);font-size:11px;letter-spacing:3px;font-weight:bold}
+h1{font-size:clamp(54px,13vw,100px);line-height:.9;letter-spacing:-5px;margin:25px 0}h1 span{color:var(--lime)}
+.date{font-size:13px;font-weight:bold;letter-spacing:1.3px}.sub{color:#ccc;font-size:14px}
+main{max-width:1000px;margin:auto;padding:45px 18px;display:grid;grid-template-columns:1fr 1fr;gap:35px}
+h2{font-size:27px;margin:12px 0 24px}.kicker.dark{color:#666}
+.ticket{width:100%;border:1px solid #ddd;border-radius:12px;background:white;padding:18px;margin:10px 0;display:flex;justify-content:space-between;align-items:center;text-align:left;cursor:pointer}
+.ticket small{display:block;color:#777;margin-top:5px}.ticket strong{font-size:14px}.ticket.active{border:2px solid #171717;background:#f0f5dc}
+form{background:white;border-radius:15px;padding:24px;box-shadow:0 12px 35px #0000000c}
+label{display:block;font-size:12px;font-weight:bold;margin:15px 0}input,select{display:block;width:100%;margin-top:7px;padding:14px;border:1px solid #ddd;border-radius:8px;font:inherit;background:white}
+.total{border-top:1px solid #eee;margin-top:22px;padding:18px 0;display:flex;justify-content:space-between;font-size:14px}.total b{font-size:18px}
+button.buy{width:100%;padding:16px;border:0;border-radius:9px;background:#111;color:var(--lime);font-weight:bold;font-size:14px}
+.note{font-size:11px;line-height:1.5;color:#777}.alert{display:none;background:#fff4d5;padding:12px;border-radius:8px;font-size:12px;line-height:1.5;margin-top:12px}
+footer{background:#101010;color:#aaa;text-align:center;padding:24px;font-size:11px}
+@media(max-width:700px){main{grid-template-columns:1fr;padding:35px 16px}.hero{padding:55px 7%}h1{letter-spacing:-3px}}
+</style>
+</head>
+<body>
+<header><div class="brand">SANCHO <span>TICKETS</span></div><div class="tag">DAKAR · 2026</div></header>
+<section class="hero"><div class="kicker">BILLETTERIE ÉVÉNEMENTIELLE</div><h1>VJ<br><span>EN CONCERT</span></h1><div class="date">MARDI 29 DÉCEMBRE 2026 · DAKAR</div><p class="sub">Prépare ta réservation pour une soirée exceptionnelle.</p></section>
+<main>
+<section><div class="kicker dark">CHOISIS TA PLACE</div><h2>Une soirée. Trois catégories.</h2>
+<button class="ticket active" data-price="5000"><span><b>STANDARD</b><small>Admission standard</small></span><strong>5 000 FCFA</strong></button>
+<button class="ticket" data-price="10000"><span><b>PREMIUM</b><small>Admission premium</small></span><strong>10 000 FCFA</strong></button>
+<button class="ticket" data-price="25000"><span><b>VIP</b><small>Admission VIP</small></span><strong>25 000 FCFA</strong></button>
+</section>
+<form id="booking"><h2>Réservation</h2>
+<label>Nom complet<input required placeholder="Ton nom et prénom"></label>
+<label>Numéro de téléphone<input required inputmode="tel" placeholder="77 000 00 00"></label>
+<label>Moyen de paiement<select><option>Wave</option><option>Orange Money</option></select></label>
+<div class="total"><span>Total à payer</span><b id="amount">5 000 FCFA</b></div>
+<button class="buy" type="submit">Continuer</button>
+<div class="alert" id="alert">Ceci est une maquette de démonstration : aucun paiement n'a été effectué et aucun billet n'a été émis. Les paiements officiels et la validation des tickets doivent être connectés avant toute vente.</div>
+<p class="note">Les ventes ne sont pas encore ouvertes sur cette version de démonstration.</p>
+</form>
+</main>
+<footer>© 2026 SANCHO TICKETS · Démonstration non valable comme billet d'entrée.</footer>
+<script>
+let price=5000;document.querySelectorAll('.ticket').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.ticket').forEach(x=>x.classList.remove('active'));b.classList.add('active');price=Number(b.dataset.price);document.getElementById('amount').textContent=price.toLocaleString('fr-FR')+' FCFA'}));
+document.getElementById('booking').addEventListener('submit',e=>{e.preventDefault();document.getElementById('alert').style.display='block'});
+</script>
+</body></html>
