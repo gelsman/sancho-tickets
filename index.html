@@ -2,51 +2,42 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SANCHO TICKETS — VJ en concert</title>
+<meta name="theme-color" content="#09090b">
+<meta name="description" content="Réservez votre place pour VJ – Concert Sancho, le 29 décembre 2026 à Dakar.">
+<title>SANCHO TICKETS — VJ Concert</title>
 <style>
-:root{--lime:#d8ff48;--ink:#111;--paper:#f4f2ed}*{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
-header{background:#101010;color:white;padding:20px 6%;display:flex;justify-content:space-between;align-items:center}
-.brand{font-weight:900;letter-spacing:2px}.brand span{color:var(--lime)}.tag{font-size:10px;letter-spacing:1px;border:1px solid #555;border-radius:30px;padding:8px 11px}
-.hero{background:radial-gradient(circle at 80% 20%,#554b20,#161616 55%);color:white;padding:65px 8% 55px;position:relative;overflow:hidden}
-.kicker{color:var(--lime);font-size:11px;letter-spacing:3px;font-weight:bold}
-h1{font-size:clamp(54px,13vw,100px);line-height:.9;letter-spacing:-5px;margin:25px 0}h1 span{color:var(--lime)}
-.date{font-size:13px;font-weight:bold;letter-spacing:1.3px}.sub{color:#ccc;font-size:14px}
-main{max-width:1000px;margin:auto;padding:45px 18px;display:grid;grid-template-columns:1fr 1fr;gap:35px}
-h2{font-size:27px;margin:12px 0 24px}.kicker.dark{color:#666}
-.ticket{width:100%;border:1px solid #ddd;border-radius:12px;background:white;padding:18px;margin:10px 0;display:flex;justify-content:space-between;align-items:center;text-align:left;cursor:pointer}
-.ticket small{display:block;color:#777;margin-top:5px}.ticket strong{font-size:14px}.ticket.active{border:2px solid #171717;background:#f0f5dc}
-form{background:white;border-radius:15px;padding:24px;box-shadow:0 12px 35px #0000000c}
-label{display:block;font-size:12px;font-weight:bold;margin:15px 0}input,select{display:block;width:100%;margin-top:7px;padding:14px;border:1px solid #ddd;border-radius:8px;font:inherit;background:white}
-.total{border-top:1px solid #eee;margin-top:22px;padding:18px 0;display:flex;justify-content:space-between;font-size:14px}.total b{font-size:18px}
-button.buy{width:100%;padding:16px;border:0;border-radius:9px;background:#111;color:var(--lime);font-weight:bold;font-size:14px}
-.note{font-size:11px;line-height:1.5;color:#777}.alert{display:none;background:#fff4d5;padding:12px;border-radius:8px;font-size:12px;line-height:1.5;margin-top:12px}
-footer{background:#101010;color:#aaa;text-align:center;padding:24px;font-size:11px}
-@media(max-width:700px){main{grid-template-columns:1fr;padding:35px 16px}.hero{padding:55px 7%}h1{letter-spacing:-3px}}
-</style>
-</head>
+:root{--bg:#09090b;--panel:#151519;--muted:#a1a1aa;--gold:#f5c451;--white:#fafafa;--line:#2b2b31}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 36px));margin:auto}
+header{padding:22px 0;border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;gap:16px}.logo{font-weight:950;letter-spacing:2px;font-size:19px}.logo span{color:var(--gold)}.nav a:last-child{border:1px solid #555;padding:10px 15px;border-radius:999px;font-size:13px}
+.hero{padding:62px 0 54px;display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:center}
+.eyebrow{color:var(--gold);font-weight:800;letter-spacing:3px;font-size:12px}.hero h1{font-size:clamp(42px,7vw,78px);line-height:.96;margin:16px 0}.hero h1 em{font-style:normal;color:var(--gold)}.lead{color:#c4c4cc;line-height:1.7;max-width:550px}
+.details{display:flex;flex-wrap:wrap;gap:10px;margin:25px 0}.pill{border:1px solid var(--line);border-radius:999px;padding:9px 13px;font-size:13px;color:#e4e4e7}
+.poster{min-height:410px;border:1px solid #34343b;border-radius:24px;background:radial-gradient(circle at 50% 25%,#66501e 0,#292015 25%,#151519 65%);display:flex;align-items:center;justify-content:center;text-align:center;padding:25px;position:relative;overflow:hidden}
+.poster:before,.poster:after{content:"";position:absolute;width:240px;height:240px;border:1px solid #ffffff20;border-radius:50%}.poster:after{width:320px;height:320px}.poster-inner{z-index:1}.poster small{letter-spacing:5px;color:#f5d98e}.poster strong{display:block;font-size:clamp(58px,9vw,100px);line-height:1;font-weight:1000;color:var(--gold);text-shadow:0 8px 35px #0008}.poster span{display:block;letter-spacing:5px;font-weight:800;margin-top:10px}
+section{padding:34px 0 55px}.section-title{font-size:30px;margin:0 0 8px}.sub{color:var(--muted);margin:0 0 25px}
+.tickets{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.ticket{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:23px;display:flex;flex-direction:column;min-height:220px}.ticket.featured{border-color:var(--gold);box-shadow:0 0 0 1px #f5c45122}.ticket h3{margin:0 0 12px;font-size:17px}.price{font-size:31px;font-weight:900;color:var(--gold)}.ticket p{color:var(--muted);font-size:13px;line-height:1.6;flex:1}.ticket a,.cta{display:inline-block;background:var(--gold);color:#17120a;font-weight:900;padding:12px 16px;border-radius:10px;text-align:center}
+.payment{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:25px;display:grid;grid-template-columns:1fr 1fr;gap:18px}.paybox{background:#0d0d10;border:1px solid var(--line);border-radius:14px;padding:18px}.paybox h3{margin:0 0 6px}.number{font-size:24px;font-weight:900;letter-spacing:1px;margin:12px 0 3px}.holder{color:var(--muted);font-size:13px}.copy{margin-top:13px;background:transparent;color:var(--gold);border:1px solid #806522;border-radius:8px;padding:9px 12px;font-weight:700;cursor:pointer}
+.notice{font-size:13px;color:#c4c4cc;line-height:1.7;margin:18px 0 0}.notice strong{color:var(--gold)}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:12px;text-align:center}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:42px}.poster{min-height:300px}.tickets{grid-template-columns:1fr}.payment{grid-template-columns:1fr}.hero h1{font-size:54px}}
+</style></head>
 <body>
-<header><div class="brand">SANCHO <span>TICKETS</span></div><div class="tag">DAKAR · 2026</div></header>
-<section class="hero"><div class="kicker">BILLETTERIE ÉVÉNEMENTIELLE</div><h1>VJ<br><span>EN CONCERT</span></h1><div class="date">MARDI 29 DÉCEMBRE 2026 · DAKAR</div><p class="sub">Prépare ta réservation pour une soirée exceptionnelle.</p></section>
-<main>
-<section><div class="kicker dark">CHOISIS TA PLACE</div><h2>Une soirée. Trois catégories.</h2>
-<button class="ticket active" data-price="5000"><span><b>STANDARD</b><small>Admission standard</small></span><strong>5 000 FCFA</strong></button>
-<button class="ticket" data-price="10000"><span><b>PREMIUM</b><small>Admission premium</small></span><strong>10 000 FCFA</strong></button>
-<button class="ticket" data-price="25000"><span><b>VIP</b><small>Admission VIP</small></span><strong>25 000 FCFA</strong></button>
-</section>
-<form id="booking"><h2>Réservation</h2>
-<label>Nom complet<input required placeholder="Ton nom et prénom"></label>
-<label>Numéro de téléphone<input required inputmode="tel" placeholder="77 000 00 00"></label>
-<label>Moyen de paiement<select><option>Wave</option><option>Orange Money</option></select></label>
-<div class="total"><span>Total à payer</span><b id="amount">5 000 FCFA</b></div>
-<button class="buy" type="submit">Continuer</button>
-<div class="alert" id="alert">Ceci est une maquette de démonstration : aucun paiement n'a été effectué et aucun billet n'a été émis. Les paiements officiels et la validation des tickets doivent être connectés avant toute vente.</div>
-<p class="note">Les ventes ne sont pas encore ouvertes sur cette version de démonstration.</p>
-</form>
-</main>
-<footer>© 2026 SANCHO TICKETS · Démonstration non valable comme billet d'entrée.</footer>
-<script>
-let price=5000;document.querySelectorAll('.ticket').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.ticket').forEach(x=>x.classList.remove('active'));b.classList.add('active');price=Number(b.dataset.price);document.getElementById('amount').textContent=price.toLocaleString('fr-FR')+' FCFA'}));
-document.getElementById('booking').addEventListener('submit',e=>{e.preventDefault();document.getElementById('alert').style.display='block'});
-</script>
+<header><div class="wrap nav"><a class="logo" href="#">SANCHO<span> TICKETS</span></a><a href="#billets">CHOISIR UN BILLET</a></div></header>
+<main><div class="wrap hero"><div><div class="eyebrow">ÉVÉNEMENT • DAKAR 2026</div>
+<h1>VJ<br><em>CONCERT</em><br>SANCHO</h1>
+<p class="lead">Une soirée à ne pas manquer avec Mouhamed Preira (VJ). Prépare-toi pour une grande ambiance à Dakar.</p>
+<div class="details"><span class="pill">📅 29 décembre 2026</span><span class="pill">📍 Esplanade du Grand Théâtre national</span><span class="pill">🕖 19h – 01h</span></div><a class="cta" href="#billets">Voir les tarifs</a></div>
+<div class="poster" role="img" aria-label="Affiche typographique VJ Concert Sancho"><div class="poster-inner"><small>MOUHAMED PREIRA</small><strong>VJ</strong><span>CONCERT SANCHO</span></div></div></div>
+<section id="billets"><div class="wrap"><h2 class="section-title">Choisis ton billet</h2><p class="sub">Les tarifs sont indiqués en francs CFA (FCFA).</p>
+<div class="tickets"><article class="ticket"><h3>STANDARD</h3><div class="price">5 000 F</div><p>Accès standard au concert.</p><a href="#paiement">Payer ce billet</a></article>
+<article class="ticket featured"><h3>PREMIUM</h3><div class="price">10 000 F</div><p>Accès premium au concert.</p><a href="#paiement">Payer ce billet</a></article>
+<article class="ticket"><h3>VIP</h3><div class="price">25 000 F</div><p>Accès VIP au concert.</p><a href="#paiement">Payer ce billet</a></article></div></div></section>
+<section id="paiement"><div class="wrap"><h2 class="section-title">Paiement</h2><p class="sub">Utilise l'un des numéros officiels ci-dessous pour effectuer ton paiement.</p>
+<div class="payment"><div class="paybox"><h3>Wave</h3><div class="number">78 424 60 94</div><div class="holder">Nom du compte : M. VJ</div><button class="copy" type="button" data-copy="784246094">Copier le numéro</button></div>
+<div class="paybox"><h3>Orange Money</h3><div class="number">77 883 71 03</div><div class="holder">Nom du compte : M. VJ</div><button class="copy" type="button" data-copy="778837103">Copier le numéro</button></div></div>
+<p class="notice"><strong>Important :</strong> vérifie le nom du bénéficiaire avant de confirmer ton transfert. Conserve la preuve de paiement et contacte l'organisateur pour la validation et la remise de ton billet. Cette page affiche les coordonnées de paiement ; elle ne confirme pas automatiquement les transactions.</p>
+</div></section></main>
+<footer><div class="wrap">© 2026 SANCHO TICKETS • Dakar, Sénégal</div></footer>
+<script>document.querySelectorAll('[data-copy]').forEach(button=>button.addEventListener('click',async()=>{const value=button.dataset.copy;try{await navigator.clipboard.writeText(value);button.textContent='Numéro copié ✓'}catch{button.textContent=value}setTimeout(()=>button.textContent='Copier le numéro',1800)}));</script>
 </body></html>
